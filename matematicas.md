@@ -5,3 +5,5 @@
 Y ahora estamos porbando la de registros con oneline. Ahora vamos a probar el stach, pero el jefe nos interrumpe por una emergencia.
 
 Lo procesos han retomado sin problema mediante el stash
+
+Nuestro cliente es primero 
