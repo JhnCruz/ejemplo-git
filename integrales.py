@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
-=======
 Este es un script para hacer integrales.
->>>>>>> integrales
+
+Hola que hace
